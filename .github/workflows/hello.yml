@@ -1,0 +1,20 @@
+# workflow(no inde3ntation required for it)
+name: Hello
+#(indentation is required for thsi  write on then press enter and by giving a tab )
+on:
+  workflow_dispatch: 
+# jobs(it tells us what the workflow should do)
+#jobs is an object so needs a indentation
+#should be insude thge workflow
+jobs:
+  say-hello:
+  # Creates a Ephermal Container with Ubuntu running(Means it will creating the container and then removeit after using it)
+    runs-on: ubuntu-latest
+    steps:
+     - name: Say hello to everyone
+       run: echo "Hello Dosto"
+# Steps
+#should be inside the the jobs
+#Actions
+#sould be inside the steps
+
